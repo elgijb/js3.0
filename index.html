@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Генератор ника</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Генератор ника</h1>
+
+  <!-- Первое поле: число месяца -->
+  <label for="day">Число месяца:</label>
+  <select id="day">
+    <option value="7" data-word="Умный">7</option>
+    <option value="15" data-word="Злой">15</option>
+    <option value="11" data-word="Вежливый">11</option>
+    <option value="3" data-word="Смелый">3</option>
+  </select>
+
+  <!-- Второе поле: месяц -->
+  <label for="month">Месяц:</label>
+  <select id="month">
+    <option value="january" data-word="синий">Январь</option>
+    <option value="june" data-word="фиолетовый">Июнь</option>
+    <option value="august" data-word="салатовый">Август</option>
+  </select>
+
+  <!-- Третье поле: год -->
+  <label for="year">Год:</label>
+  <select id="year">
+    <option value="1997" data-word="бык">1997</option>
+    <option value="2010" data-word="орёл">2010</option>
+    <option value="2008" data-word="тигр">2008</option>
+    <option value="2005" data-word="волк">2005</option>
+  </select>
+
+  <!-- Поле для вывода -->
+  <input type="text" id="fioOutput" placeholder="Ваш ник появится здесь" readonly>
+
+  <script src="script.js"></script>
+</body>
+</html>
